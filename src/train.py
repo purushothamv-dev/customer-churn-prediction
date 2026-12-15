@@ -1,4 +1,4 @@
-"""Train and compare churn-classification models."""
+"""Train and compare churn-classification models.""
 from __future__ import annotations
 import argparse
 import json
