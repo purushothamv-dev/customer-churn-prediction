@@ -1,0 +1,13 @@
+customer_id,tenure_months,monthly_charges,contract_type,internet_service,tech_support,payment_method,paperless_billing,senior_citizen,has_dependents
+CUST00001,6,18.0,Month-to-month,DSL,Yes,Credit card,Yes,1,Yes
+CUST00002,56,37.55,Month-to-month,DSL,Yes,Mailed check,Yes,0,No
+CUST00003,47,26.73,Month-to-month,Fiber optic,Yes,Bank transfer,Yes,0,No
+CUST00004,32,18.0,Month-to-month,DSL,No,Mailed check,No,1,Yes
+CUST00005,31,42.12,Month-to-month,Fiber optic,No,Mailed check,Yes,1,Yes
+CUST00006,62,105.12,One year,DSL,Yes,Mailed check,Yes,0,No
+CUST00007,6,70.89,One year,DSL,No,Electronic check,Yes,0,No
+CUST00008,50,104.26,Two year,Fiber optic,No,Mailed check,Yes,1,Yes
+CUST00009,14,82.27,One year,DSL,No,Credit card,Yes,0,No
+CUST00010,6,91.56,One year,Fiber optic,No,Bank transfer,Yes,0,Yes
+CUST00011,38,49.48,Month-to-month,DSL,No,Credit card,Yes,1,No
+CUST00012,71,85.1,One year,No,No,Credit card,No,0,No
