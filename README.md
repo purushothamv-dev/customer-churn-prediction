@@ -1,4 +1,4 @@
-# Customer Churn Prediction System (Project 009)
+# Customer Churn Prediction System 
 
 A machine-learning classification project that estimates whether a customer is likely to leave a subscription-based service. It compares Logistic Regression and Random Forest using a reproducible preprocessing and evaluation pipeline.
 
@@ -20,7 +20,7 @@ A machine-learning classification project that estimates whether a customer is l
 ## Repository structure
 
 ```text
-009-customer-churn-prediction-ml/
+customer-churn-prediction/
 ├── data/
 │   └── customer_churn.csv
 ├── models/                 # generated model is ignored by Git
